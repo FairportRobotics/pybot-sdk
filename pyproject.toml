@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pybot-sdk"
-version = "2026.12.14"
+version = "2026.12.15"
 description = "Development tools for RobotPy robot projects"
 readme = "README.md"
 requires-python = ">=3.10"
